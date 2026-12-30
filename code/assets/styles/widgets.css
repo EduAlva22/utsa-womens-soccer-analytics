@@ -1,0 +1,96 @@
+/* ========================================
+   RADIO BUTTONS
+======================================== */
+
+div[data-testid="stRadio"] [role="radiogroup"] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    padding: 6px;
+}
+
+div[data-testid="stRadio"] [role="radiogroup"] label {
+    flex: 0 0 auto;
+    justify-content: center;
+
+    border-radius: var(--radius-small);
+    padding: 10px 14px;
+
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+div[data-testid="stRadio"] label p {
+    white-space: nowrap;
+}
+
+div[data-testid="stRadio"] [role="radiogroup"] label:hover {
+    background-color: var(--surface-hover);
+}
+
+div[data-testid="stRadio"] label:has(input:checked) {
+    background-color: var(--utsa-blue);
+    box-shadow: inset 0 -3px 0 var(--utsa-orange);
+}
+
+div[data-testid="stRadio"] label:has(input:checked) p {
+    color: var(--utsa-orange);
+    font-weight: 700;
+}
+
+/* ========================================
+   NATIVE METRICS
+======================================== */
+
+[data-testid="stMetric"] {
+    background-color: transparent;
+    padding: 4px 0;
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary);
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* ========================================
+   TABLES AND FILTERS
+======================================== */
+
+[data-testid="stDataFrame"] {
+    border-radius: var(--radius-small);
+    overflow: hidden;
+}
+
+[data-testid="stSelectbox"] {
+    border-radius: var(--radius-small);
+}
+
+[data-testid="stProgress"] {
+    margin-top: 2px;
+    margin-bottom: 2px;
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.stButton > button,
+.stFormSubmitButton > button {
+    border-radius: var(--radius-small);
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+.stButton > button:hover,
+.stFormSubmitButton > button:hover {
+    border-color: var(--utsa-orange);
+}

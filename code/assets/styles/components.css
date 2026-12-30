@@ -1,0 +1,262 @@
+/* ========================================
+   KPI CARDS
+======================================== */
+
+.kpi-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+
+    min-height: 112px;
+    padding: 18px 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    box-sizing: border-box;
+
+    transition: border-color 0.2s ease;
+}
+
+.kpi-card:hover {
+    border-color: var(--utsa-orange);
+}
+
+.kpi-label {
+    color: var(--text-secondary);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.kpi-value {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+.kpi-default {
+    color: var(--text-primary);
+}
+
+.kpi-success {
+    color: var(--success);
+}
+
+.kpi-danger {
+    color: var(--danger);
+}
+
+.kpi-neutral {
+    color: var(--neutral);
+}
+
+.kpi-orange {
+    color: var(--utsa-orange);
+}
+
+.kpi-yellow {
+    color: var(--warning);
+}
+
+/* ========================================
+   RECORD CARDS
+======================================== */
+
+.record-card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+}
+
+.record-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 14px;
+}
+
+.record-header span:last-child {
+    color: var(--text-primary);
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.record-bar {
+    display: flex;
+    overflow: hidden;
+
+    width: 100%;
+    height: var(--record-bar-height);
+
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.record-win,
+.record-draw,
+.record-loss {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 12px;
+    font-weight: 700;
+    color: white;
+
+    overflow: hidden;
+}
+
+.record-win {
+    background-color: var(--win-color);
+}
+
+.record-draw {
+    background-color: var(--draw-color);
+}
+
+.record-loss {
+    background-color: var(--loss-color);
+}
+
+/* Record legend */
+
+.record-legend {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+.record-legend-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+}
+
+/* ========================================
+   STANDARD PANELS
+======================================== */
+
+div[class*="st-key-panel_"] {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: var(--panel-padding);
+    box-sizing: border-box;
+}
+
+.panel-header {
+    margin-bottom: 4px;
+}
+
+.panel-title {
+    color: var(--text-primary);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.panel-subtitle {
+    color: var(--text-secondary);
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 4px;
+}
+
+/* ========================================
+   STATISTIC BARS
+======================================== */
+
+.stat-item {
+    margin-bottom: 4px;
+    padding: 2px 0;
+}
+
+.stat-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    color: var(--text-primary);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.stat-value {
+    color: var(--text-primary);
+    font-size: 20px;
+    font-weight: 700;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+.stat-track {
+    width: 100%;
+    height: var(--stat-bar-height);
+    background-color: var(--border);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.stat-fill {
+    height: 100%;
+    border-radius: 5px;
+    transition: width 0.25s ease;
+}
+
+.stat-description {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Responsive components */
+
+@media screen and (max-width: 768px) {
+
+    .kpi-card {
+        min-height: 90px;
+        padding: 12px 8px;
+    }
+
+    .kpi-value {
+        font-size: 24px;
+    }
+
+    .record-header {
+        font-size: 12px;
+    }
+
+    .record-header span:last-child {
+        font-size: 13px;
+    }
+
+    .stat-value {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,34 @@
+:root {
+    /* Brand */
+    --utsa-orange: #F15A22;
+    --utsa-blue: #0C2340;
+    --comparison-blue: #527BAF;
+
+    /* Surfaces */
+    --background: #080F19;
+    --surface: #142132;
+    --surface-hover: #1C2D42;
+    --border: #29384A;
+
+    /* Typography */
+    --text-primary: #F5F7FA;
+    --text-secondary: #A7B5C7;
+
+    /* Semantic colors */
+    --success: #4ADE80;
+    --danger: #F87171;
+    --neutral: #94A3B8;
+
+    --win-color: #21865B;
+    --draw-color: #64748B;
+    --loss-color: #B94B4B;
+
+    /* Dimensions */
+    --radius: 12px;
+    --radius-small: 8px;
+    --panel-padding: 18px;
+    --stat-bar-height: 16px;
+    --record-bar-height: 32px;
+
+    --warning: #EAB308;
+}
